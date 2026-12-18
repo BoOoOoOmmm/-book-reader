@@ -1,0 +1,3 @@
+[submodule "packages/epub-engine/foliate-js"]
+	path = packages/epub-engine/foliate-js
+	url = https://github.com/johnfactotum/foliate-js
