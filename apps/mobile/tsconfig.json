@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "lib": ["ES2022", "DOM"],
+    "types": ["react-native"],
+    "paths": {
+      "epub-engine": ["../../packages/epub-engine/src"],
+      "theme-schema": ["../../packages/theme-schema/src"]
+    }
+  },
+  "include": ["src", "index.js"]
+}

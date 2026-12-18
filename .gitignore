@@ -1,0 +1,25 @@
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# React Native / Android
+apps/mobile/android/
+apps/mobile/ios/
+*.hprof
+.gradle/
+local.properties
+*.iml
+.idea/
+
+# PDFium prebuilt binaries (drop in per docs/PHASE-0.md §3)
+apps/mobile/native/android/pdfium/prebuilt/
+*.so
+*.a
+
+# Test books
+apps/mobile/assets/test-book.*
+
+# OS
+.DS_Store
